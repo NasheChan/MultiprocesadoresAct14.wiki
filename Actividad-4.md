@@ -1,3 +1,6 @@
+Excel que muestra las gráficas y el procesamiento de ambas computadoras
+[https://docs.google.com/spreadsheets/d/1RvDHm52zXeh1WPlaXAr0untVhWmtQpTLA96bXUY_XCM/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1RvDHm52zXeh1WPlaXAr0untVhWmtQpTLA96bXUY_XCM/edit?usp=sharing)
+
 Librerías
 ```Python
 #include<stdio.h>
