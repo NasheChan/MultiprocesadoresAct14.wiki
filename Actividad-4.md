@@ -1,6 +1,9 @@
 Excel que muestra las gráficas y el procesamiento de ambas computadoras
 [https://docs.google.com/spreadsheets/d/1RvDHm52zXeh1WPlaXAr0untVhWmtQpTLA96bXUY_XCM/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1RvDHm52zXeh1WPlaXAr0untVhWmtQpTLA96bXUY_XCM/edit?usp=sharing)
 
+Presentación de computadoras y threads.
+[https://docs.google.com/presentation/d/1Tbf673-J2AO7n1oMLxQKy8yDI_jEQz553aelXHBeivU/edit?usp=sharing](https://docs.google.com/presentation/d/1Tbf673-J2AO7n1oMLxQKy8yDI_jEQz553aelXHBeivU/edit?usp=sharing)
+
 Librerías
 ```Python
 #include<stdio.h>
